@@ -1,0 +1,52 @@
+:root {
+  /* Palet Warna Full Hitam */
+  --warna-latar: #000000;
+  --warna-kartu: #0a0a0a;
+  --warna-teks: #ffffff;
+  --warna-teks-sekunder: #a3a3a3;
+  --warna-aksen: #ffffff;
+  --warna-aksen-gelap: #d4d4d4;
+  --warna-aksen-lembut: #171717;
+  --warna-border: #262626;
+
+  --font-utama: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --radius-kecil: 8px;
+  --radius-besar: 16px;
+  --transisi: 250ms ease;
+  --lebar-maks: 1120px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-utama);
+  background-color: var(--warna-latar);
+  color: var(--warna-teks);
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+<!-- pembatas sementara
