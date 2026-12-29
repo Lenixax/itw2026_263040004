@@ -1,14 +1,14 @@
 :root {
-  --warna-latar: #000000;
-  --warna-kartu: #0a0a0a;
+  --bg: #000000;
+  --warna-kartu: #0a0808;
   --warna-teks: #ffffff;
   --warna-teks-sekunder: #a3a3a3;
   --warna-aksen: #ffffff;
-  --warna-aksen-gelap: #d4d4d4;
-  --warna-aksen-lembut: #171717;
+  --warna-tombol: #b8acac;
+  --warna-aksen-lembut: #000000;
   --warna-border: #262626;
 
-  --font-utama: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-utama: "Inter", system-ui,  sans-serif;
 
   --radius-kecil: 8px;
   --radius-besar: 16px;
@@ -31,7 +31,7 @@ html {
 
 body {
   font-family: var(--font-utama);
-  background-color: var(--warna-latar);
+  background-color: var(--bg);
   color: var(--warna-teks);
   line-height: 1.65;
   overflow-x: hidden;
@@ -236,7 +236,7 @@ main {
 
 .tombol-utama:hover,
 .tombol-kirim:hover {
-  background-color: var(--warna-aksen-gelap);
+  background-color: var(--warna-tombol);
   transform: translateY(-2px);
 }
 
@@ -399,7 +399,7 @@ main {
 .tombol-proyek {
   margin-top: auto;
   text-align: center;
-  background-color: var(--warna-latar);
+  background-color: var(--bg);
   border-color: var(--warna-border);
   color: var(--warna-teks);
 }
@@ -445,7 +445,7 @@ main {
   padding: 11px 14px;
   border-radius: var(--radius-kecil);
   border: 1px solid var(--warna-border);
-  background-color: var(--warna-latar);
+  background-color: var(--bg);
   color: var(--warna-teks);
   transition: border-color var(--transisi);
 }
