@@ -340,54 +340,6 @@ main {
 }
 
 /* Pembatas sementara */
-.keahlian {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 20px;
-}
-
-.kotak-keahlian {
-  background-color: var(--warna-kartu);
-  border: 1px solid var(--warna-border);
-  border-radius: var(--radius-besar);
-  padding: 24px;
-  transition: transform var(--transisi), border-color var(--transisi);
-}
-
-.kotak-keahlian:hover {
-  transform: translateY(-4px);
-  border-color: var(--warna-aksen);
-}
-
-.kotak-keahlian strong {
-  font-size: 13px;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--warna-teks-sekunder);
-}
-
-.kotak-keahlian h3 {
-  margin: 4px 0 16px;
-  font-size: 18px;
-}
-
-.daftar-label {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.label-item {
-  font-size: 14px;
-  font-weight: 500;
-  padding: 5px 11px;
-  border-radius: var(--radius-kecil);
-  background-color: var(--warna-aksen-lembut);
-  border: 1px solid var(--warna-border);
-  color: var(--warna-teks);
-}
-
-/* Pembatas sementara */
 .daftar-proyek {
   display: grid;
   grid-template-columns: 1fr;
