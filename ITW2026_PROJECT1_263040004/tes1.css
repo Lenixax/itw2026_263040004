@@ -387,3 +387,222 @@ main {
   color: var(--warna-teks);
 }
 
+/* Pembatas sementara */
+.daftar-proyek {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.kartu-proyek {
+  background-color: var(--warna-kartu);
+  border: 1px solid var(--warna-border);
+  border-radius: var(--radius-besar);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--transisi), border-color var(--transisi);
+}
+
+.kartu-proyek:hover {
+  transform: translateY(-5px);
+  border-color: var(--warna-aksen);
+}
+
+.gambar-proyek-wrapper {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background-color: var(--warna-aksen-lembut);
+}
+
+.gambar-proyek {
+  width: 100%;
+  height: 100%;
+  transition: transform 350ms ease;
+}
+
+.kartu-proyek:hover .gambar-proyek {
+  transform: scale(1.04);
+}
+
+.info-proyek {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 12px;
+}
+
+.nomor-proyek {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--warna-teks-sekunder);
+}
+
+.info-proyek p {
+  color: var(--warna-teks-sekunder);
+  font-size: 15px;
+}
+
+.tombol-proyek {
+  margin-top: auto;
+  text-align: center;
+  background-color: var(--warna-latar);
+  border-color: var(--warna-border);
+  color: var(--warna-teks);
+}
+
+.tombol-proyek:hover {
+  background-color: var(--warna-aksen);
+  border-color: var(--warna-aksen);
+  color: #000000;
+}
+
+/*  */
+.kontak-wrapper {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.form-kontak {
+  background-color: var(--warna-kartu);
+  border: 1px solid var(--warna-border);
+  border-radius: var(--radius-besar);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.grup-input {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.grup-input label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.grup-input input,
+.grup-input textarea {
+  font-family: inherit;
+  font-size: 15px;
+  padding: 11px 14px;
+  border-radius: var(--radius-kecil);
+  border: 1px solid var(--warna-border);
+  background-color: var(--warna-latar);
+  color: var(--warna-teks);
+  transition: border-color var(--transisi);
+}
+
+.grup-input input:focus,
+.grup-input textarea:focus {
+  outline: none;
+  border-color: var(--warna-aksen);
+}
+
+.daftar-kontak {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.kartu-kontak {
+  background-color: var(--warna-kartu);
+  border: 1px solid var(--warna-border);
+  border-radius: var(--radius-besar);
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform var(--transisi), border-color var(--transisi);
+}
+
+.kartu-kontak:hover {
+  transform: translateX(4px);
+  border-color: var(--warna-aksen);
+}
+
+.info-kontak {
+  display: flex;
+  flex-direction: column;
+}
+
+.label-kontak {
+  font-size: 13px;
+  color: var(--warna-teks-sekunder);
+}
+
+.isi-kontak {
+  font-size: 16px;
+  word-break: break-word;
+}
+
+.ikon-panah {
+  font-size: 20px;
+  color: var(--warna-teks);
+}
+
+/* pembatas sementara */
+.footer-utama {
+  margin-top: 48px;
+  padding: 28px 20px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--warna-teks-sekunder);
+  border-top: 1px solid var(--warna-border);
+  background-color: var(--warna-kartu);
+}
+
+/* pembatas sementara */
+@media (min-width: 768px) {
+  .hamburger-icon {
+    display: none;
+  }
+
+  .header-utama {
+    padding: 16px 32px;
+    flex-wrap: nowrap;
+  }
+
+  .navigasi-utama {
+    width: auto;
+    flex-direction: row;
+    max-height: none;
+    opacity: 1;
+    margin-top: 0;
+    gap: 8px;
+  }
+
+  .section-hero {
+    grid-template-columns: 1.2fr 0.8fr;
+    padding: 80px 0 56px;
+  }
+
+  .foto-profil {
+    width: 300px;
+    height: 300px;
+  }
+
+  .keahlian {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .daftar-proyek {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .kontak-wrapper {
+    grid-template-columns: 1.2fr 0.8fr;
+  }
+}
+
+@media (min-width: 1024px) {
+  .daftar-proyek {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
