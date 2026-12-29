@@ -174,5 +174,95 @@ main {
   margin-top: 6px;
 }
  
+/* Pembatas sementara */
+.section-hero {
+  padding: 56px 0 40px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+  align-items: center;
+  animation: masuk-halus 700ms ease both;
+}
 
+.hero-label {
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--warna-teks);
+  background-color: var(--warna-aksen-lembut);
+  border: 1px solid var(--warna-border);
+  padding: 5px 13px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+}
+
+.hero-teks h1 {
+  font-size: clamp(32px, 5vw, 52px);
+  line-height: 1.15;
+  margin-bottom: 16px;
+}
+
+.tagline {
+  font-size: 17px;
+  color: var(--warna-teks-sekunder);
+  margin-bottom: 28px;
+  max-width: 55ch;
+}
+
+.hero-aksi {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.tombol-utama,
+.tombol-sekunder,
+.tombol-proyek,
+.tombol-kirim {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: var(--radius-kecil);
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: transform var(--transisi), background-color var(--transisi), color var(--transisi), border-color var(--transisi);
+}
+
+.tombol-utama,
+.tombol-kirim {
+  background-color: var(--warna-aksen);
+  color: #000000;
+}
+
+.tombol-utama:hover,
+.tombol-kirim:hover {
+  background-color: var(--warna-aksen-gelap);
+  transform: translateY(-2px);
+}
+
+.tombol-sekunder {
+  background-color: transparent;
+  color: var(--warna-teks);
+  border-color: var(--warna-border);
+}
+
+.tombol-sekunder:hover {
+  border-color: var(--warna-aksen);
+  color: var(--warna-aksen);
+  transform: translateY(-2px);
+}
+
+.hero-gambar {
+  display: flex;
+  justify-content: center;
+}
+
+.foto-profil {
+  width: 260px;
+  height: 260px;
+  border-radius: 35%;
+  border: 3px solid var(--warna-aksen);
+  background-color: var(--warna-kartu);
+}
 
