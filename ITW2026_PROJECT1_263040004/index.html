@@ -30,15 +30,6 @@
     </nav>
   </header>
 
-  <nav class="navigasi-utama" aria-label="Navigasi Utama">
-      <a href="#about">01. Tentang</a>
-      <a href="#pendidikan">02. Pendidikan</a>
-      <a href="#skills">03. Keahlian</a>
-      <a href="#projects">04. Proyek</a>
-      <a href="#contact">05. Kontak</a>
-    </nav>
-  </header>
-
   <!-- Pembatas -->
 
   <main>
@@ -179,7 +170,29 @@
       </div>
     </section>
 
-    <!-- pembatas sementara -->
+          <!-- pembatas sementara -->
+
+          <!-- Ganti kode_form_kamu dengan URL endpoint dari dashboard Formspree -->
+<form action="https://formspree.io/f/kode_form_kamu" method="POST" class="form-kontak">
+  <div class="grup-input">
+    <label for="nama">Nama</label>
+    <input type="text" id="nama" name="nama" placeholder="Nama lengkap" required autocomplete="name">
+  </div>
+
+  <div class="grup-input">
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" placeholder="nama@email.com" required autocomplete="email">
+  </div>
+
+  <div class="grup-input">
+    <label for="pesan">Pesan</label>
+    <textarea id="pesan" name="pesan" rows="5" placeholder="Tulis pesan Anda..." required></textarea>
+  </div>
+
+  <button type="submit" class="tombol-kirim">Kirim</button>
+</form>
+
+      
         <div class="daftar-kontak">
           <a class="kartu-kontak" href="https://wa.me/6287874714186?text=Halo_Rezka,_saya_melihat_portofolio_web_kamu." target="_blank" rel="noopener noreferrer">
             <div class="info-kontak">
@@ -208,7 +221,7 @@
           <a class="kartu-kontak" href="https://www.instagram.com/username_ig_kamu/" target="_blank" rel="noopener noreferrer">
             <div class="info-kontak">
               <span class="label-kontak">Instagram</span>
-              <strong class="isi-kontak">@username_ig_kamu</strong>
+              <strong class="isi-kontak">@mrezkaibrahim</strong>
             </div>
             <span class="ikon-panah" aria-hidden="true">↗️</span>
           </a>
@@ -220,11 +233,5 @@
   <footer class="footer-utama">
     <p>&copy; 2026 Muhammad Rezka Ibrahim — Informatika UNPAS. Dibuat dengan HTML5 &amp; CSS3 murni.</p>
   </footer>
-</body>
-</html>
-
-        
-
-
 </body>
 </html>
